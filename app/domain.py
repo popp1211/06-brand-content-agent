@@ -18,7 +18,7 @@ SAMPLE_TASK = {
     "brand": "企业服务与获客 Agent 套件",
     "positioning": "面向企业服务团队的可验收 Agent 交付方法",
     "month": "2026-12",
-    "focus": ["L3 准入材料初筛", "行业获客地图", "交付健康度看板"],
+    "focus": ["Agent 交付验收方法", "行业获客地图", "交付健康度看板"],
     "channels": ["公众号", "视频号", "知乎", "企微社群"],
     "weekly_output_limit": 6,
 }
